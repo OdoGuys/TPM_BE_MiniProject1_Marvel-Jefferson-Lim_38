@@ -54,4 +54,4 @@ Lalu buka alamat yang muncul di terminal (biasanya http://localhost:3000).
 
 ## Catatan
 
-Data tidak disimpan permanen. Kalau halaman di-refresh, data kembali ke contoh awal. Penyimpanan ke database baru dibahas di Week 2.
+Data tidak disimpan permanen. Kalau halaman di-refresh, data kembali ke contoh awal. 
