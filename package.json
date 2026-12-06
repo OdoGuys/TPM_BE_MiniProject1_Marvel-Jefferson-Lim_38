@@ -1,0 +1,10 @@
+{
+  "name": "tpm-be-miniproject1-odoo-38",
+  "version": "1.0.0",
+  "description": "Kebun Kecil - jurnal perawatan tanaman hias (HTML + Vanilla JS ES Modules)",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "ISC"
+}
